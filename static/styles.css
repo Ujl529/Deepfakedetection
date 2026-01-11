@@ -1,0 +1,106 @@
+body {
+    background: linear-gradient(to top, #000000, grey);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: sans-serif;
+}
+nav{
+    width: 100%;
+    height: 75px;
+    line-height: 75px;
+    padding: 0px, 100px;
+    position: fixed;
+    top: 0px;
+    background-color: black;
+    box-shadow: 0px 10px 20px rgb(49, 49, 49);
+}
+ nav ul{
+    text-align: center;
+}
+nav p{
+    text-align: end;
+}
+nav li{
+    display: inline;
+    list-style: none;
+}
+nav li a{
+    font-size: 18px;
+    letter-spacing: 1px;
+    padding: 0px 30px;
+    color: white;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    cursor: pointer;
+    position: relative;
+    top: -12px;
+}
+nav p a{
+    font-size: 18px;
+    letter-spacing: 1px;
+    padding: 0px 30px;
+    color: white;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    cursor: pointer;
+    position: relative;
+    top: -102px;
+}
+.info h1{
+    letter-spacing: 1px;
+    padding: 0px 30px;
+    color: white;
+    font-family: Arial, sans-serif;
+    position: relative;
+}
+.info pre{
+    font-size: 18px;
+    letter-spacing: 1px;
+    padding: 0px 30px;
+    color: white;
+    font-family: Arial, sans-serif;
+    position: relative;
+}
+button{
+padding: 15px 40px;
+font-family: Arial, sans-serif;
+font-size: 20px;
+border-color: white;
+color: white;
+background-color: rgb(39, 39, 39);
+border-radius: 30px;
+text-decoration: none;
+position: relative;
+left: 20px;
+}
+.info2 h1{
+    letter-spacing: 1px;
+    padding: 0px 30px;
+    color: white;
+    font-family: Arial, sans-serif;
+    position: relative;
+}
+.info2 pre{
+    font-size: 18px;
+    letter-spacing: 1px;
+    padding: 0px 30px;
+    color: white;
+    font-family: Arial, sans-serif;
+    position: relative;
+}
+.info2{
+    position: relative;
+    top: 150px;
+    right: 365px;
+}
+.info{
+    position: relative;
+    top: -150px;
+    left: 210px;
+}
+.logo img{
+    position: relative;
+    right: 200px;
+}

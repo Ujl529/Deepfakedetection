@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="vineet\Vineet\index.html">Home</a></li>
+            <li><a href="#">Features</a></li>
+            <li><a href="#">About</a></li>
+        </ul>
+        <p><a href="login/login.html">Login</a></p>
+    </nav>
+    <div class="info">
+        <h1>VIDEO AUTHENTICATOR
+        </h1>
+        <pre>Upload your Video to check if any potential Face swap or 
+Manipulation is in the video.
+Our AI will analyse the video and highlights the changes. 
+        </pre>
+        <form action="{{ url_for('upload_videos') }}" method="POST" enctype="multipart/form-data">
+            <label for="source_video">Source Video:</label>
+            <input type="file" name="source_video" id="source_video" accept="video/*" required>
+            <label for="target_video">Target Video:</label>
+            <input type="file" name="target_video" id="target_video" accept="video/*" required>
+            <button type="submit">Submit</button>
+        </form>        
+    </div>
+    <div class="info2">
+        <h1>AUDIO AUTHENTICATOR
+        </h1>
+        <pre>Ensure the authenticity of your audio with our 
+authentication feature.
+Our AI not only detects visual deep fakes but also analyses 
+audio to identify any manipulated voices or sound alterations. 
+            
+        </pre>
+        <button>CLICK HERE FOR AUDIO AUTHENTICATION</button>
+    </div>
+    <div class="logo">
+        <img src="{{ url_for('static', filename='img1.png') }}" alt="Image">
+
+    </div>
+</body>
+</html>
